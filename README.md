@@ -54,7 +54,7 @@ The public workbench uses a browser state and a visual motion preview. It does n
 - Robot/chemistry logo: existing project branding; no bird motif.
 - DM Sans font: bundled locally under the SIL Open Font License, included in `assets/FONT-LICENSE.txt`.
 - Visual inspiration: [Stanford HomeBody project page](https://tml.stanford.edu/homebody/). This site uses original text, layout code, diagrams, and project media.
-- Chemistry model: [Raven](https://ravenllm.com/).
+- Chemistry model: [Raven](https://ravenllm.io/).
 - Robot skills: [ZiyaoG/piper_llm_skills](https://github.com/ZiyaoG/piper_llm_skills). This repository is private; its link is labeled as requiring GitHub access. Its visibility is independent of this public homepage.
 
 The framework is described as a research direction. Demonstration videos document physical operations and do not claim measured autonomous recursive improvement or scientific performance benchmarks.
